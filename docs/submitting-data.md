@@ -147,6 +147,14 @@ Every survey is either **Open** or **Restricted**.
   colour: at drone densities a coloured point cloud shows almost as much as
   the orthomosaic.
 
+Restricted surveys are held under the
+[CARE Principles for Indigenous Data Governance](https://www.gida-global.org/care):
+Collective benefit, Authority to control, Responsibility and Ethics. Their
+survey and site pages say so. Anyone who wants access to what is not
+published, or wants to use a Restricted survey, emails
+[ncdp@deakin.edu.au](mailto:ncdp@deakin.edu.au) with the survey ID; the NCDP
+team passes the request on to the data custodians, who decide.
+
 The portal checks each survey's location against the areas covered by these
 agreements. If you submit a survey from such an area as Open, you'll see a
 warning, and until the NCDP team has reviewed the access level with you, it
