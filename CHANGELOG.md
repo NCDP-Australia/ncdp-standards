@@ -8,6 +8,18 @@ releases, whose major number the set continues.
 
 (Add changes here; rename to the revision when it is released.)
 
+## Revision 5.07 — 2026-12-02: Restricted surveys under the CARE Principles, in their own archive
+
+**Minor revision** (wording; schema unchanged at v5.0).
+
+- **Submitting a survey, Access level** (`submitting-data.md`): Restricted surveys are held under the CARE
+  Principles for Indigenous Data Governance; anyone who wants access to what is not published, or to use a
+  Restricted survey, emails ncdp@deakin.edu.au with the survey ID, and the data custodians decide.
+- Restricted surveys, and surveys from data-agreement areas, are kept in a separate restricted archive at NCI,
+  apart from the open archive, and never published from there; only the DSM and the uncoloured point cloud are
+  copied into the open archive after the NCDP team's review.
+- The link to the CARE Principles now points to GIDA's current page (gida-global.org/careprinciples).
+
 ## Revision 5.06 — 2026-11-27: possible beach works; two references completed; site report 2.3.2
 
 **Minor revision** (method text and references; schema unchanged at v5.0).
